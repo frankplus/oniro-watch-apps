@@ -1,0 +1,267 @@
+{
+  "module": {
+    "name": "entry",
+    "type": "entry",
+    "description": "$string:app_name",
+    "mainElement": "ActivityAbility",
+    "deviceTypes": [
+      "wearable"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "abilities": [
+      {
+        "name": "AlarmAbility",
+        "srcEntry": "./ets/abilities/WatchAbility.ets",
+        "label": "$string:Alarm",
+        "icon": "$media:ic_alarm",
+        "startWindowIcon": "$media:ic_alarm",
+        "startWindowBackground": "$color:black",
+        "launchType": "singleton",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "action.system.home"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "TimerAbility",
+        "srcEntry": "./ets/abilities/WatchAbility.ets",
+        "label": "$string:Timer",
+        "icon": "$media:ic_timer",
+        "startWindowIcon": "$media:ic_timer",
+        "startWindowBackground": "$color:black",
+        "launchType": "singleton",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "action.system.home"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "StopwatchAbility",
+        "srcEntry": "./ets/abilities/WatchAbility.ets",
+        "label": "$string:Stopwatch",
+        "icon": "$media:ic_stopwatch",
+        "startWindowIcon": "$media:ic_stopwatch",
+        "startWindowBackground": "$color:black",
+        "launchType": "singleton",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "action.system.home"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "CalendarAbility",
+        "srcEntry": "./ets/abilities/WatchAbility.ets",
+        "label": "$string:Calendar",
+        "icon": "$media:ic_calendar",
+        "startWindowIcon": "$media:ic_calendar",
+        "startWindowBackground": "$color:black",
+        "launchType": "singleton",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "action.system.home"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "WorldClockAbility",
+        "srcEntry": "./ets/abilities/WatchAbility.ets",
+        "label": "$string:WorldClock",
+        "icon": "$media:ic_worldclock",
+        "startWindowIcon": "$media:ic_worldclock",
+        "startWindowBackground": "$color:black",
+        "launchType": "singleton",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "action.system.home"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "CalculatorAbility",
+        "srcEntry": "./ets/abilities/WatchAbility.ets",
+        "label": "$string:Calculator",
+        "icon": "$media:ic_calculator",
+        "startWindowIcon": "$media:ic_calculator",
+        "startWindowBackground": "$color:black",
+        "launchType": "singleton",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "action.system.home"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "BreatheAbility",
+        "srcEntry": "./ets/abilities/WatchAbility.ets",
+        "label": "$string:Breathe",
+        "icon": "$media:ic_breathe",
+        "startWindowIcon": "$media:ic_breathe",
+        "startWindowBackground": "$color:black",
+        "launchType": "singleton",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "action.system.home"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "ActivityAbility",
+        "srcEntry": "./ets/abilities/WatchAbility.ets",
+        "label": "$string:Activity",
+        "icon": "$media:ic_activity",
+        "startWindowIcon": "$media:ic_activity",
+        "startWindowBackground": "$color:black",
+        "launchType": "singleton",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "action.system.home"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "CompassAbility",
+        "srcEntry": "./ets/abilities/WatchAbility.ets",
+        "label": "$string:Compass",
+        "icon": "$media:ic_compass",
+        "startWindowIcon": "$media:ic_compass",
+        "startWindowBackground": "$color:black",
+        "launchType": "singleton",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "action.system.home"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "WorkoutAbility",
+        "srcEntry": "./ets/abilities/WatchAbility.ets",
+        "label": "$string:Workout",
+        "icon": "$media:ic_workout",
+        "startWindowIcon": "$media:ic_workout",
+        "startWindowBackground": "$color:black",
+        "launchType": "singleton",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "action.system.home"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "RingAbility",
+        "srcEntry": "./ets/abilities/RingAbility.ets",
+        "label": "$string:Ring",
+        "icon": "$media:ic_alarm",
+        "startWindowIcon": "$media:ic_alarm",
+        "startWindowBackground": "$color:black",
+        "launchType": "singleton",
+        "exported": false,
+        "excludeFromMissions": true
+      }
+    ],
+    "extensionAbilities": [
+      {
+        "name": "RearmService",
+        "srcEntry": "./ets/abilities/RearmService.ets",
+        "type": "service",
+        "exported": true
+      }
+    ],
+    "requestPermissions": [
+      {
+        "name": "ohos.permission.VIBRATE"
+      },
+      {
+        "name": "ohos.permission.START_ABILITIES_FROM_BACKGROUND"
+      },
+      {
+        "name": "ohos.permission.POWER_MANAGER"
+      },
+      {
+        "name": "ohos.permission.ACTIVITY_MOTION",
+        "reason": "$string:why_steps",
+        "usedScene": {
+          "abilities": [
+            "ActivityAbility",
+            "WorkoutAbility"
+          ],
+          "when": "inuse"
+        }
+      },
+      {
+        "name": "ohos.permission.READ_HEALTH_DATA",
+        "reason": "$string:why_heart",
+        "usedScene": {
+          "abilities": [
+            "WorkoutAbility"
+          ],
+          "when": "inuse"
+        }
+      }
+    ]
+  }
+}

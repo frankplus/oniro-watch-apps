@@ -1,0 +1,27 @@
+# Pushing a version tag (v1.2.3) builds the apps from that commit, attaches the
+# package to the GitHub release of the tag, and publishes it to the Oniro App
+# Store. Raise versionCode in genconf.py and run it before tagging.
+#
+# Alarms and timers use system APIs (@ohos.systemTimer, ServiceExtensionAbility),
+# so this compiles against the full SDK and signs as a system app. The store
+# holds a version signed that way for an admin's approval.
+name: Publish to the Oniro App Store
+on:
+  pull_request:
+  push:
+    tags: ['v*']
+permissions:
+  id-token: write   # proves to the store which repository and commit this is
+  contents: write   # creates the GitHub release that hosts the package
+jobs:
+  publish:
+    uses: eclipse-oniro4openharmony/oniro-app-store-actions/.github/workflows/publish.yml@v1
+    with:
+      app-name: Oniro Watch Apps
+      developer: Eclipse Oniro for OpenHarmony contributors
+      # OpenHarmony 6.1 full SDK, API 23 (compileSdkVersion in build-profile.json5).
+      sdk-archive-url: https://cidownload.openharmony.cn/version/Master_Version/OpenHarmony_6.1.0.47/20261031_010437/version-Master_Version-OpenHarmony_6.1.0.47-20261031_010437-ohos-sdk-full_6.1-LTS.tar.gz
+      sdk-archive-sha256: 31b0d09b487fe32ffc2487df3e9b926cd6172607a4151615025189b065ea2de6
+      apl: system_basic
+      acls: ohos.permission.POWER_MANAGER
+      app-privilege-capabilities: AllowAppUsePrivilegeExtension

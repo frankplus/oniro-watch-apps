@@ -1,0 +1,15 @@
+{
+  "src": [
+    "pages/AlarmPage",
+    "pages/TimerPage",
+    "pages/StopwatchPage",
+    "pages/CalendarPage",
+    "pages/WorldClockPage",
+    "pages/CalculatorPage",
+    "pages/BreathePage",
+    "pages/ActivityPage",
+    "pages/CompassPage",
+    "pages/WorkoutPage",
+    "pages/RingPage"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "Oniro Watch Apps"
+    },
+    {
+      "name": "Ring",
+      "value": "Alarm"
+    },
+    {
+      "name": "Alarm",
+      "value": "Alarms"
+    },
+    {
+      "name": "Timer",
+      "value": "Timer"
+    },
+    {
+      "name": "Stopwatch",
+      "value": "Stopwatch"
+    },
+    {
+      "name": "Calendar",
+      "value": "Calendar"
+    },
+    {
+      "name": "WorldClock",
+      "value": "World clock"
+    },
+    {
+      "name": "Calculator",
+      "value": "Calculator"
+    },
+    {
+      "name": "Breathe",
+      "value": "Breathe"
+    },
+    {
+      "name": "Activity",
+      "value": "Activity"
+    },
+    {
+      "name": "Compass",
+      "value": "Compass"
+    },
+    {
+      "name": "Workout",
+      "value": "Workout"
+    },
+    {
+      "name": "why_steps",
+      "value": "Counts your steps"
+    },
+    {
+      "name": "why_heart",
+      "value": "Measures your heart rate"
+    }
+  ]
+}
